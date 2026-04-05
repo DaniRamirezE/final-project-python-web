@@ -24,3 +24,7 @@ def emotion_detector(text_to_analyze):
 
 # Ejemplo de uso (opcional, para probar tu código):
 # print(emotion_detector("I am so happy that I am learning Python!"))
+
+# Añade esto al final de tu archivo para generar la salida:
+resultado = emotion_detector("I love this new technology")
+print(resultado)
